@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "xaGbrK7EXxQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PC\\Desktop\\sistemsko\\drugi\\sistemsko.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
